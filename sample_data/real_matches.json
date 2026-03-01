@@ -1,0 +1,6578 @@
+[
+  {
+    "match_id": "FD_538017",
+    "date": "2026-01-31",
+    "competition": "Premier League",
+    "home_team": "Brighton & Hove Albion FC",
+    "away_team": "Everton FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Brighton & Hove Albion FC hosted Everton FC in the Premier League. The match finished 1-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538020",
+    "date": "2026-01-31",
+    "competition": "Premier League",
+    "home_team": "Leeds United FC",
+    "away_team": "Arsenal FC",
+    "score": "0-4",
+    "venue": "Unknown",
+    "commentary": "Leeds United FC hosted Arsenal FC in the Premier League. The match finished 0-4. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538024",
+    "date": "2026-01-31",
+    "competition": "Premier League",
+    "home_team": "Wolverhampton Wanderers FC",
+    "away_team": "AFC Bournemouth",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Wolverhampton Wanderers FC hosted AFC Bournemouth in the Premier League. The match finished 0-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538018",
+    "date": "2026-01-31",
+    "competition": "Premier League",
+    "home_team": "Chelsea FC",
+    "away_team": "West Ham United FC",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Chelsea FC hosted West Ham United FC in the Premier League. The match finished 3-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538019",
+    "date": "2026-01-31",
+    "competition": "Premier League",
+    "home_team": "Liverpool FC",
+    "away_team": "Newcastle United FC",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "Liverpool FC hosted Newcastle United FC in the Premier League. The match finished 4-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538016",
+    "date": "2026-02-01",
+    "competition": "Premier League",
+    "home_team": "Aston Villa FC",
+    "away_team": "Brentford FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Aston Villa FC hosted Brentford FC in the Premier League. The match finished 0-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538021",
+    "date": "2026-02-01",
+    "competition": "Premier League",
+    "home_team": "Manchester United FC",
+    "away_team": "Fulham FC",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Manchester United FC hosted Fulham FC in the Premier League. The match finished 3-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538022",
+    "date": "2026-02-01",
+    "competition": "Premier League",
+    "home_team": "Nottingham Forest FC",
+    "away_team": "Crystal Palace FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Nottingham Forest FC hosted Crystal Palace FC in the Premier League. The match finished 1-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538023",
+    "date": "2026-02-01",
+    "competition": "Premier League",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Manchester City FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Tottenham Hotspur FC hosted Manchester City FC in the Premier League. The match finished 2-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw",
+      "high-scoring"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538015",
+    "date": "2026-02-02",
+    "competition": "Premier League",
+    "home_team": "Sunderland AFC",
+    "away_team": "Burnley FC",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Sunderland AFC hosted Burnley FC in the Premier League. The match finished 3-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538031",
+    "date": "2026-02-06",
+    "competition": "Premier League",
+    "home_team": "Leeds United FC",
+    "away_team": "Nottingham Forest FC",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "Leeds United FC hosted Nottingham Forest FC in the Premier League. The match finished 3-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538032",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Manchester United FC",
+    "away_team": "Tottenham Hotspur FC",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Manchester United FC hosted Tottenham Hotspur FC in the Premier League. The match finished 2-0. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538025",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "AFC Bournemouth",
+    "away_team": "Aston Villa FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "AFC Bournemouth hosted Aston Villa FC in the Premier League. The match finished 1-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538027",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Arsenal FC",
+    "away_team": "Sunderland AFC",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Arsenal FC hosted Sunderland AFC in the Premier League. The match finished 3-0. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538028",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Burnley FC",
+    "away_team": "West Ham United FC",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Burnley FC hosted West Ham United FC in the Premier League. The match finished 0-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538029",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Fulham FC",
+    "away_team": "Everton FC",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Fulham FC hosted Everton FC in the Premier League. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538034",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Wolverhampton Wanderers FC",
+    "away_team": "Chelsea FC",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "Wolverhampton Wanderers FC hosted Chelsea FC in the Premier League. The match finished 1-3. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538033",
+    "date": "2026-02-07",
+    "competition": "Premier League",
+    "home_team": "Newcastle United FC",
+    "away_team": "Brentford FC",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "Newcastle United FC hosted Brentford FC in the Premier League. The match finished 2-3. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538026",
+    "date": "2026-02-08",
+    "competition": "Premier League",
+    "home_team": "Brighton & Hove Albion FC",
+    "away_team": "Crystal Palace FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Brighton & Hove Albion FC hosted Crystal Palace FC in the Premier League. The match finished 0-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538030",
+    "date": "2026-02-08",
+    "competition": "Premier League",
+    "home_team": "Liverpool FC",
+    "away_team": "Manchester City FC",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Liverpool FC hosted Manchester City FC in the Premier League. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538039",
+    "date": "2026-02-10",
+    "competition": "Premier League",
+    "home_team": "Chelsea FC",
+    "away_team": "Leeds United FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Chelsea FC hosted Leeds United FC in the Premier League. The match finished 2-2. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw",
+      "high-scoring"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538040",
+    "date": "2026-02-10",
+    "competition": "Premier League",
+    "home_team": "Everton FC",
+    "away_team": "AFC Bournemouth",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Everton FC hosted AFC Bournemouth in the Premier League. The match finished 1-2. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538043",
+    "date": "2026-02-10",
+    "competition": "Premier League",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Newcastle United FC",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Tottenham Hotspur FC hosted Newcastle United FC in the Premier League. The match finished 1-2. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538044",
+    "date": "2026-02-10",
+    "competition": "Premier League",
+    "home_team": "West Ham United FC",
+    "away_team": "Manchester United FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "West Ham United FC hosted Manchester United FC in the Premier League. The match finished 1-1. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538036",
+    "date": "2026-02-11",
+    "competition": "Premier League",
+    "home_team": "Aston Villa FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Aston Villa FC hosted Brighton & Hove Albion FC in the Premier League. The match finished 1-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538041",
+    "date": "2026-02-11",
+    "competition": "Premier League",
+    "home_team": "Manchester City FC",
+    "away_team": "Fulham FC",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Manchester City FC hosted Fulham FC in the Premier League. The match finished 3-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538042",
+    "date": "2026-02-11",
+    "competition": "Premier League",
+    "home_team": "Nottingham Forest FC",
+    "away_team": "Wolverhampton Wanderers FC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Nottingham Forest FC hosted Wolverhampton Wanderers FC in the Premier League. The match finished 0-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538037",
+    "date": "2026-02-11",
+    "competition": "Premier League",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Burnley FC",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "Crystal Palace FC hosted Burnley FC in the Premier League. The match finished 2-3. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538035",
+    "date": "2026-02-11",
+    "competition": "Premier League",
+    "home_team": "Sunderland AFC",
+    "away_team": "Liverpool FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Sunderland AFC hosted Liverpool FC in the Premier League. The match finished 0-1. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538038",
+    "date": "2026-02-12",
+    "competition": "Premier League",
+    "home_team": "Brentford FC",
+    "away_team": "Arsenal FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Brentford FC hosted Arsenal FC in the Premier League. The match finished 1-1. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538094",
+    "date": "2026-02-18",
+    "competition": "Premier League",
+    "home_team": "Wolverhampton Wanderers FC",
+    "away_team": "Arsenal FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Wolverhampton Wanderers FC hosted Arsenal FC in the Premier League. The match finished 2-2. Matchday 31 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw",
+      "high-scoring"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538046",
+    "date": "2026-02-21",
+    "competition": "Premier League",
+    "home_team": "Aston Villa FC",
+    "away_team": "Leeds United FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Aston Villa FC hosted Leeds United FC in the Premier League. The match finished 1-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538048",
+    "date": "2026-02-21",
+    "competition": "Premier League",
+    "home_team": "Brentford FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Brentford FC hosted Brighton & Hove Albion FC in the Premier League. The match finished 0-2. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538049",
+    "date": "2026-02-21",
+    "competition": "Premier League",
+    "home_team": "Chelsea FC",
+    "away_team": "Burnley FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Chelsea FC hosted Burnley FC in the Premier League. The match finished 1-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538054",
+    "date": "2026-02-21",
+    "competition": "Premier League",
+    "home_team": "West Ham United FC",
+    "away_team": "AFC Bournemouth",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "West Ham United FC hosted AFC Bournemouth in the Premier League. The match finished 0-0. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538051",
+    "date": "2026-02-21",
+    "competition": "Premier League",
+    "home_team": "Manchester City FC",
+    "away_team": "Newcastle United FC",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Manchester City FC hosted Newcastle United FC in the Premier League. The match finished 2-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538045",
+    "date": "2026-02-22",
+    "competition": "Premier League",
+    "home_team": "Sunderland AFC",
+    "away_team": "Fulham FC",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "Sunderland AFC hosted Fulham FC in the Premier League. The match finished 1-3. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538047",
+    "date": "2026-02-22",
+    "competition": "Premier League",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Wolverhampton Wanderers FC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Crystal Palace FC hosted Wolverhampton Wanderers FC in the Premier League. The match finished 1-0. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538052",
+    "date": "2026-02-22",
+    "competition": "Premier League",
+    "home_team": "Nottingham Forest FC",
+    "away_team": "Liverpool FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Nottingham Forest FC hosted Liverpool FC in the Premier League. The match finished 0-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538053",
+    "date": "2026-02-22",
+    "competition": "Premier League",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Arsenal FC",
+    "score": "1-4",
+    "venue": "Unknown",
+    "commentary": "Tottenham Hotspur FC hosted Arsenal FC in the Premier League. The match finished 1-4. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538050",
+    "date": "2026-02-23",
+    "competition": "Premier League",
+    "home_team": "Everton FC",
+    "away_team": "Manchester United FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Everton FC hosted Manchester United FC in the Premier League. The match finished 0-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_538064",
+    "date": "2026-02-27",
+    "competition": "Premier League",
+    "home_team": "Wolverhampton Wanderers FC",
+    "away_team": "Aston Villa FC",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Wolverhampton Wanderers FC hosted Aston Villa FC in the Premier League. The match finished 2-0. Matchday 28 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "premier-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552055",
+    "date": "2026-02-17",
+    "competition": "UEFA Champions League",
+    "home_team": "Galatasaray SK",
+    "away_team": "Juventus FC",
+    "score": "5-2",
+    "venue": "Unknown",
+    "commentary": "Galatasaray SK hosted Juventus FC in the UEFA Champions League. The match finished 5-2. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552052",
+    "date": "2026-02-17",
+    "competition": "UEFA Champions League",
+    "home_team": "Sport Lisboa e Benfica",
+    "away_team": "Real Madrid CF",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Sport Lisboa e Benfica hosted Real Madrid CF in the UEFA Champions League. The match finished 0-1. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552053",
+    "date": "2026-02-17",
+    "competition": "UEFA Champions League",
+    "home_team": "AS Monaco FC",
+    "away_team": "Paris Saint-Germain FC",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "AS Monaco FC hosted Paris Saint-Germain FC in the UEFA Champions League. The match finished 2-3. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552057",
+    "date": "2026-02-17",
+    "competition": "UEFA Champions League",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Atalanta BC",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Borussia Dortmund hosted Atalanta BC in the UEFA Champions League. The match finished 2-0. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552054",
+    "date": "2026-02-18",
+    "competition": "UEFA Champions League",
+    "home_team": "Qaraba\u011f A\u011fdam FK",
+    "away_team": "Newcastle United FC",
+    "score": "1-6",
+    "venue": "Unknown",
+    "commentary": "Qaraba\u011f A\u011fdam FK hosted Newcastle United FC in the UEFA Champions League. The match finished 1-6. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552056",
+    "date": "2026-02-18",
+    "competition": "UEFA Champions League",
+    "home_team": "Club Brugge KV",
+    "away_team": "Club Atl\u00e9tico de Madrid",
+    "score": "3-3",
+    "venue": "Unknown",
+    "commentary": "Club Brugge KV hosted Club Atl\u00e9tico de Madrid in the UEFA Champions League. The match finished 3-3. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "draw",
+      "big-win",
+      "high-scoring"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552058",
+    "date": "2026-02-18",
+    "competition": "UEFA Champions League",
+    "home_team": "PAE Olympiakos SFP",
+    "away_team": "Bayer 04 Leverkusen",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "PAE Olympiakos SFP hosted Bayer 04 Leverkusen in the UEFA Champions League. The match finished 0-2. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552059",
+    "date": "2026-02-18",
+    "competition": "UEFA Champions League",
+    "home_team": "FK Bod\u00f8/Glimt",
+    "away_team": "FC Internazionale Milano",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "FK Bod\u00f8/Glimt hosted FC Internazionale Milano in the UEFA Champions League. The match finished 3-1. Matchday 1 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552064",
+    "date": "2026-02-24",
+    "competition": "UEFA Champions League",
+    "home_team": "Club Atl\u00e9tico de Madrid",
+    "away_team": "Club Brugge KV",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "Club Atl\u00e9tico de Madrid hosted Club Brugge KV in the UEFA Champions League. The match finished 4-1. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552062",
+    "date": "2026-02-24",
+    "competition": "UEFA Champions League",
+    "home_team": "Newcastle United FC",
+    "away_team": "Qaraba\u011f A\u011fdam FK",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Newcastle United FC hosted Qaraba\u011f A\u011fdam FK in the UEFA Champions League. The match finished 3-2. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552066",
+    "date": "2026-02-24",
+    "competition": "UEFA Champions League",
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "PAE Olympiakos SFP",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Bayer 04 Leverkusen hosted PAE Olympiakos SFP in the UEFA Champions League. The match finished 0-0. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552067",
+    "date": "2026-02-24",
+    "competition": "UEFA Champions League",
+    "home_team": "FC Internazionale Milano",
+    "away_team": "FK Bod\u00f8/Glimt",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "FC Internazionale Milano hosted FK Bod\u00f8/Glimt in the UEFA Champions League. The match finished 1-2. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552065",
+    "date": "2026-02-25",
+    "competition": "UEFA Champions League",
+    "home_team": "Atalanta BC",
+    "away_team": "Borussia Dortmund",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "Atalanta BC hosted Borussia Dortmund in the UEFA Champions League. The match finished 4-1. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552060",
+    "date": "2026-02-25",
+    "competition": "UEFA Champions League",
+    "home_team": "Real Madrid CF",
+    "away_team": "Sport Lisboa e Benfica",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Real Madrid CF hosted Sport Lisboa e Benfica in the UEFA Champions League. The match finished 2-1. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552061",
+    "date": "2026-02-25",
+    "competition": "UEFA Champions League",
+    "home_team": "Paris Saint-Germain FC",
+    "away_team": "AS Monaco FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Paris Saint-Germain FC hosted AS Monaco FC in the UEFA Champions League. The match finished 2-2. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "draw",
+      "high-scoring"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_552063",
+    "date": "2026-02-25",
+    "competition": "UEFA Champions League",
+    "home_team": "Juventus FC",
+    "away_team": "Galatasaray SK",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Juventus FC hosted Galatasaray SK in the UEFA Champions League. The match finished 3-2. Matchday 2 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "uefa-champions-league",
+      "high-scoring",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540582",
+    "date": "2026-01-30",
+    "competition": "Bundesliga",
+    "home_team": "1. FC K\u00f6ln",
+    "away_team": "VfL Wolfsburg",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "1. FC K\u00f6ln hosted VfL Wolfsburg in the Bundesliga. The match finished 1-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540578",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Bayer 04 Leverkusen",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "Eintracht Frankfurt hosted Bayer 04 Leverkusen in the Bundesliga. The match finished 1-3. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540580",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "RB Leipzig",
+    "away_team": "1. FSV Mainz 05",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "RB Leipzig hosted 1. FSV Mainz 05 in the Bundesliga. The match finished 1-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540581",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "SV Werder Bremen",
+    "away_team": "Borussia M\u00f6nchengladbach",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "SV Werder Bremen hosted Borussia M\u00f6nchengladbach in the Bundesliga. The match finished 1-1. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540583",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "TSG 1899 Hoffenheim",
+    "away_team": "1. FC Union Berlin",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "TSG 1899 Hoffenheim hosted 1. FC Union Berlin in the Bundesliga. The match finished 3-1. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540584",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "FC Augsburg",
+    "away_team": "FC St. Pauli 1910",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "FC Augsburg hosted FC St. Pauli 1910 in the Bundesliga. The match finished 2-1. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540577",
+    "date": "2026-01-31",
+    "competition": "Bundesliga",
+    "home_team": "Hamburger SV",
+    "away_team": "FC Bayern M\u00fcnchen",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Hamburger SV hosted FC Bayern M\u00fcnchen in the Bundesliga. The match finished 2-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540579",
+    "date": "2026-02-01",
+    "competition": "Bundesliga",
+    "home_team": "VfB Stuttgart",
+    "away_team": "SC Freiburg",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "VfB Stuttgart hosted SC Freiburg in the Bundesliga. The match finished 1-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540585",
+    "date": "2026-02-01",
+    "competition": "Bundesliga",
+    "home_team": "Borussia Dortmund",
+    "away_team": "1. FC Heidenheim 1846",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Borussia Dortmund hosted 1. FC Heidenheim 1846 in the Bundesliga. The match finished 3-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540587",
+    "date": "2026-02-06",
+    "competition": "Bundesliga",
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Eintracht Frankfurt",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "1. FC Union Berlin hosted Eintracht Frankfurt in the Bundesliga. The match finished 1-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540588",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "VfL Wolfsburg",
+    "away_team": "Borussia Dortmund",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "VfL Wolfsburg hosted Borussia Dortmund in the Bundesliga. The match finished 1-2. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540590",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "SC Freiburg",
+    "away_team": "SV Werder Bremen",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "SC Freiburg hosted SV Werder Bremen in the Bundesliga. The match finished 1-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540591",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "FC St. Pauli 1910",
+    "away_team": "VfB Stuttgart",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "FC St. Pauli 1910 hosted VfB Stuttgart in the Bundesliga. The match finished 2-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540592",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "FC Augsburg",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "1. FSV Mainz 05 hosted FC Augsburg in the Bundesliga. The match finished 2-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540594",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "1. FC Heidenheim 1846",
+    "away_team": "Hamburger SV",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "1. FC Heidenheim 1846 hosted Hamburger SV in the Bundesliga. The match finished 0-2. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540586",
+    "date": "2026-02-07",
+    "competition": "Bundesliga",
+    "home_team": "Borussia M\u00f6nchengladbach",
+    "away_team": "Bayer 04 Leverkusen",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Borussia M\u00f6nchengladbach hosted Bayer 04 Leverkusen in the Bundesliga. The match finished 1-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540589",
+    "date": "2026-02-08",
+    "competition": "Bundesliga",
+    "home_team": "1. FC K\u00f6ln",
+    "away_team": "RB Leipzig",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "1. FC K\u00f6ln hosted RB Leipzig in the Bundesliga. The match finished 1-2. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540593",
+    "date": "2026-02-08",
+    "competition": "Bundesliga",
+    "home_team": "FC Bayern M\u00fcnchen",
+    "away_team": "TSG 1899 Hoffenheim",
+    "score": "5-1",
+    "venue": "Unknown",
+    "commentary": "FC Bayern M\u00fcnchen hosted TSG 1899 Hoffenheim in the Bundesliga. The match finished 5-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540597",
+    "date": "2026-02-13",
+    "competition": "Bundesliga",
+    "home_team": "Borussia Dortmund",
+    "away_team": "1. FSV Mainz 05",
+    "score": "4-0",
+    "venue": "Unknown",
+    "commentary": "Borussia Dortmund hosted 1. FSV Mainz 05 in the Bundesliga. The match finished 4-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540595",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "SV Werder Bremen",
+    "away_team": "FC Bayern M\u00fcnchen",
+    "score": "0-3",
+    "venue": "Unknown",
+    "commentary": "SV Werder Bremen hosted FC Bayern M\u00fcnchen in the Bundesliga. The match finished 0-3. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540596",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "TSG 1899 Hoffenheim",
+    "away_team": "SC Freiburg",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "TSG 1899 Hoffenheim hosted SC Freiburg in the Bundesliga. The match finished 3-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540598",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Borussia M\u00f6nchengladbach",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Eintracht Frankfurt hosted Borussia M\u00f6nchengladbach in the Bundesliga. The match finished 3-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540600",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "Hamburger SV",
+    "away_team": "1. FC Union Berlin",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "Hamburger SV hosted 1. FC Union Berlin in the Bundesliga. The match finished 3-2. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540601",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "FC St. Pauli 1910",
+    "score": "4-0",
+    "venue": "Unknown",
+    "commentary": "Bayer 04 Leverkusen hosted FC St. Pauli 1910 in the Bundesliga. The match finished 4-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540603",
+    "date": "2026-02-14",
+    "competition": "Bundesliga",
+    "home_team": "VfB Stuttgart",
+    "away_team": "1. FC K\u00f6ln",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "VfB Stuttgart hosted 1. FC K\u00f6ln in the Bundesliga. The match finished 3-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540602",
+    "date": "2026-02-15",
+    "competition": "Bundesliga",
+    "home_team": "FC Augsburg",
+    "away_team": "1. FC Heidenheim 1846",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "FC Augsburg hosted 1. FC Heidenheim 1846 in the Bundesliga. The match finished 1-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540599",
+    "date": "2026-02-15",
+    "competition": "Bundesliga",
+    "home_team": "RB Leipzig",
+    "away_team": "VfL Wolfsburg",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "RB Leipzig hosted VfL Wolfsburg in the Bundesliga. The match finished 2-2. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540612",
+    "date": "2026-02-20",
+    "competition": "Bundesliga",
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Hamburger SV",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "1. FSV Mainz 05 hosted Hamburger SV in the Bundesliga. The match finished 1-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540604",
+    "date": "2026-02-21",
+    "competition": "Bundesliga",
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Bayer 04 Leverkusen",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "1. FC Union Berlin hosted Bayer 04 Leverkusen in the Bundesliga. The match finished 1-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540605",
+    "date": "2026-02-21",
+    "competition": "Bundesliga",
+    "home_team": "FC Bayern M\u00fcnchen",
+    "away_team": "Eintracht Frankfurt",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "FC Bayern M\u00fcnchen hosted Eintracht Frankfurt in the Bundesliga. The match finished 3-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "high-scoring",
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540610",
+    "date": "2026-02-21",
+    "competition": "Bundesliga",
+    "home_team": "VfL Wolfsburg",
+    "away_team": "FC Augsburg",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "VfL Wolfsburg hosted FC Augsburg in the Bundesliga. The match finished 2-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "bundesliga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540611",
+    "date": "2026-02-21",
+    "competition": "Bundesliga",
+    "home_team": "1. FC K\u00f6ln",
+    "away_team": "TSG 1899 Hoffenheim",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "1. FC K\u00f6ln hosted TSG 1899 Hoffenheim in the Bundesliga. The match finished 2-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540606",
+    "date": "2026-02-21",
+    "competition": "Bundesliga",
+    "home_team": "RB Leipzig",
+    "away_team": "Borussia Dortmund",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "RB Leipzig hosted Borussia Dortmund in the Bundesliga. The match finished 2-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540609",
+    "date": "2026-02-22",
+    "competition": "Bundesliga",
+    "home_team": "SC Freiburg",
+    "away_team": "Borussia M\u00f6nchengladbach",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "SC Freiburg hosted Borussia M\u00f6nchengladbach in the Bundesliga. The match finished 2-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540607",
+    "date": "2026-02-22",
+    "competition": "Bundesliga",
+    "home_team": "FC St. Pauli 1910",
+    "away_team": "SV Werder Bremen",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "FC St. Pauli 1910 hosted SV Werder Bremen in the Bundesliga. The match finished 2-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540608",
+    "date": "2026-02-22",
+    "competition": "Bundesliga",
+    "home_team": "1. FC Heidenheim 1846",
+    "away_team": "VfB Stuttgart",
+    "score": "3-3",
+    "venue": "Unknown",
+    "commentary": "1. FC Heidenheim 1846 hosted VfB Stuttgart in the Bundesliga. The match finished 3-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "big-win",
+      "high-scoring",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_540621",
+    "date": "2026-02-27",
+    "competition": "Bundesliga",
+    "home_team": "FC Augsburg",
+    "away_team": "1. FC K\u00f6ln",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "FC Augsburg hosted 1. FC K\u00f6ln in the Bundesliga. The match finished 2-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "bundesliga"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537039",
+    "date": "2026-01-30",
+    "competition": "Serie A",
+    "home_team": "SS Lazio",
+    "away_team": "Genoa CFC",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "SS Lazio hosted Genoa CFC in the Serie A. The match finished 3-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537041",
+    "date": "2026-01-31",
+    "competition": "Serie A",
+    "home_team": "AC Pisa 1909",
+    "away_team": "US Sassuolo Calcio",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "AC Pisa 1909 hosted US Sassuolo Calcio in the Serie A. The match finished 1-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537042",
+    "date": "2026-01-31",
+    "competition": "Serie A",
+    "home_team": "SSC Napoli",
+    "away_team": "ACF Fiorentina",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "SSC Napoli hosted ACF Fiorentina in the Serie A. The match finished 2-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537035",
+    "date": "2026-01-31",
+    "competition": "Serie A",
+    "home_team": "Cagliari Calcio",
+    "away_team": "Hellas Verona FC",
+    "score": "4-0",
+    "venue": "Unknown",
+    "commentary": "Cagliari Calcio hosted Hellas Verona FC in the Serie A. The match finished 4-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537038",
+    "date": "2026-02-01",
+    "competition": "Serie A",
+    "home_team": "Torino FC",
+    "away_team": "US Lecce",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Torino FC hosted US Lecce in the Serie A. The match finished 1-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537036",
+    "date": "2026-02-01",
+    "competition": "Serie A",
+    "home_team": "Como 1907",
+    "away_team": "Atalanta BC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Como 1907 hosted Atalanta BC in the Serie A. The match finished 0-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537044",
+    "date": "2026-02-01",
+    "competition": "Serie A",
+    "home_team": "US Cremonese",
+    "away_team": "FC Internazionale Milano",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "US Cremonese hosted FC Internazionale Milano in the Serie A. The match finished 0-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537040",
+    "date": "2026-02-01",
+    "competition": "Serie A",
+    "home_team": "Parma Calcio 1913",
+    "away_team": "Juventus FC",
+    "score": "1-4",
+    "venue": "Unknown",
+    "commentary": "Parma Calcio 1913 hosted Juventus FC in the Serie A. The match finished 1-4. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537043",
+    "date": "2026-02-02",
+    "competition": "Serie A",
+    "home_team": "Udinese Calcio",
+    "away_team": "AS Roma",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Udinese Calcio hosted AS Roma in the Serie A. The match finished 1-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537037",
+    "date": "2026-02-03",
+    "competition": "Serie A",
+    "home_team": "Bologna FC 1909",
+    "away_team": "AC Milan",
+    "score": "0-3",
+    "venue": "Unknown",
+    "commentary": "Bologna FC 1909 hosted AC Milan in the Serie A. The match finished 0-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "big-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537051",
+    "date": "2026-02-06",
+    "competition": "Serie A",
+    "home_team": "Hellas Verona FC",
+    "away_team": "AC Pisa 1909",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Hellas Verona FC hosted AC Pisa 1909 in the Serie A. The match finished 0-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537049",
+    "date": "2026-02-07",
+    "competition": "Serie A",
+    "home_team": "Genoa CFC",
+    "away_team": "SSC Napoli",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "Genoa CFC hosted SSC Napoli in the Serie A. The match finished 2-3. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537045",
+    "date": "2026-02-07",
+    "competition": "Serie A",
+    "home_team": "ACF Fiorentina",
+    "away_team": "Torino FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "ACF Fiorentina hosted Torino FC in the Serie A. The match finished 2-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537050",
+    "date": "2026-02-08",
+    "competition": "Serie A",
+    "home_team": "Bologna FC 1909",
+    "away_team": "Parma Calcio 1913",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Bologna FC 1909 hosted Parma Calcio 1913 in the Serie A. The match finished 0-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537054",
+    "date": "2026-02-08",
+    "competition": "Serie A",
+    "home_team": "US Lecce",
+    "away_team": "Udinese Calcio",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "US Lecce hosted Udinese Calcio in the Serie A. The match finished 2-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537053",
+    "date": "2026-02-08",
+    "competition": "Serie A",
+    "home_team": "US Sassuolo Calcio",
+    "away_team": "FC Internazionale Milano",
+    "score": "0-5",
+    "venue": "Unknown",
+    "commentary": "US Sassuolo Calcio hosted FC Internazionale Milano in the Serie A. The match finished 0-5. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537052",
+    "date": "2026-02-08",
+    "competition": "Serie A",
+    "home_team": "Juventus FC",
+    "away_team": "SS Lazio",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Juventus FC hosted SS Lazio in the Serie A. The match finished 2-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537048",
+    "date": "2026-02-09",
+    "competition": "Serie A",
+    "home_team": "Atalanta BC",
+    "away_team": "US Cremonese",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Atalanta BC hosted US Cremonese in the Serie A. The match finished 2-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537047",
+    "date": "2026-02-09",
+    "competition": "Serie A",
+    "home_team": "AS Roma",
+    "away_team": "Cagliari Calcio",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "AS Roma hosted Cagliari Calcio in the Serie A. The match finished 2-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537061",
+    "date": "2026-02-13",
+    "competition": "Serie A",
+    "home_team": "AC Pisa 1909",
+    "away_team": "AC Milan",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "AC Pisa 1909 hosted AC Milan in the Serie A. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537056",
+    "date": "2026-02-14",
+    "competition": "Serie A",
+    "home_team": "Como 1907",
+    "away_team": "ACF Fiorentina",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Como 1907 hosted ACF Fiorentina in the Serie A. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537059",
+    "date": "2026-02-14",
+    "competition": "Serie A",
+    "home_team": "SS Lazio",
+    "away_team": "Atalanta BC",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "SS Lazio hosted Atalanta BC in the Serie A. The match finished 0-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537058",
+    "date": "2026-02-14",
+    "competition": "Serie A",
+    "home_team": "FC Internazionale Milano",
+    "away_team": "Juventus FC",
+    "score": "3-2",
+    "venue": "Unknown",
+    "commentary": "FC Internazionale Milano hosted Juventus FC in the Serie A. The match finished 3-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537063",
+    "date": "2026-02-15",
+    "competition": "Serie A",
+    "home_team": "Udinese Calcio",
+    "away_team": "US Sassuolo Calcio",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Udinese Calcio hosted US Sassuolo Calcio in the Serie A. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537060",
+    "date": "2026-02-15",
+    "competition": "Serie A",
+    "home_team": "Parma Calcio 1913",
+    "away_team": "Hellas Verona FC",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Parma Calcio 1913 hosted Hellas Verona FC in the Serie A. The match finished 2-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537064",
+    "date": "2026-02-15",
+    "competition": "Serie A",
+    "home_team": "US Cremonese",
+    "away_team": "Genoa CFC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "US Cremonese hosted Genoa CFC in the Serie A. The match finished 0-0. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537057",
+    "date": "2026-02-15",
+    "competition": "Serie A",
+    "home_team": "Torino FC",
+    "away_team": "Bologna FC 1909",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Torino FC hosted Bologna FC 1909 in the Serie A. The match finished 1-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537062",
+    "date": "2026-02-15",
+    "competition": "Serie A",
+    "home_team": "SSC Napoli",
+    "away_team": "AS Roma",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "SSC Napoli hosted AS Roma in the Serie A. The match finished 2-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537055",
+    "date": "2026-02-16",
+    "competition": "Serie A",
+    "home_team": "Cagliari Calcio",
+    "away_team": "US Lecce",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Cagliari Calcio hosted US Lecce in the Serie A. The match finished 0-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537046",
+    "date": "2026-02-18",
+    "competition": "Serie A",
+    "home_team": "AC Milan",
+    "away_team": "Como 1907",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "AC Milan hosted Como 1907 in the Serie A. The match finished 1-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537073",
+    "date": "2026-02-20",
+    "competition": "Serie A",
+    "home_team": "US Sassuolo Calcio",
+    "away_team": "Hellas Verona FC",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "US Sassuolo Calcio hosted Hellas Verona FC in the Serie A. The match finished 3-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537072",
+    "date": "2026-02-21",
+    "competition": "Serie A",
+    "home_team": "Juventus FC",
+    "away_team": "Como 1907",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Juventus FC hosted Como 1907 in the Serie A. The match finished 0-2. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537074",
+    "date": "2026-02-21",
+    "competition": "Serie A",
+    "home_team": "US Lecce",
+    "away_team": "FC Internazionale Milano",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "US Lecce hosted FC Internazionale Milano in the Serie A. The match finished 0-2. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537069",
+    "date": "2026-02-21",
+    "competition": "Serie A",
+    "home_team": "Cagliari Calcio",
+    "away_team": "SS Lazio",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Cagliari Calcio hosted SS Lazio in the Serie A. The match finished 0-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537070",
+    "date": "2026-02-22",
+    "competition": "Serie A",
+    "home_team": "Genoa CFC",
+    "away_team": "Torino FC",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Genoa CFC hosted Torino FC in the Serie A. The match finished 3-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537068",
+    "date": "2026-02-22",
+    "competition": "Serie A",
+    "home_team": "Atalanta BC",
+    "away_team": "SSC Napoli",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Atalanta BC hosted SSC Napoli in the Serie A. The match finished 2-1. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537066",
+    "date": "2026-02-22",
+    "competition": "Serie A",
+    "home_team": "AC Milan",
+    "away_team": "Parma Calcio 1913",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "AC Milan hosted Parma Calcio 1913 in the Serie A. The match finished 0-1. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537067",
+    "date": "2026-02-22",
+    "competition": "Serie A",
+    "home_team": "AS Roma",
+    "away_team": "US Cremonese",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "AS Roma hosted US Cremonese in the Serie A. The match finished 3-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537065",
+    "date": "2026-02-23",
+    "competition": "Serie A",
+    "home_team": "ACF Fiorentina",
+    "away_team": "AC Pisa 1909",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "ACF Fiorentina hosted AC Pisa 1909 in the Serie A. The match finished 1-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537071",
+    "date": "2026-02-23",
+    "competition": "Serie A",
+    "home_team": "Bologna FC 1909",
+    "away_team": "Udinese Calcio",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Bologna FC 1909 hosted Udinese Calcio in the Serie A. The match finished 1-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_537080",
+    "date": "2026-02-27",
+    "competition": "Serie A",
+    "home_team": "Parma Calcio 1913",
+    "away_team": "Cagliari Calcio",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Parma Calcio 1913 hosted Cagliari Calcio in the Serie A. The match finished 1-1. Matchday 27 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "serie-a"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544425",
+    "date": "2026-01-30",
+    "competition": "La Liga",
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Deportivo Alav\u00e9s",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "RCD Espanyol de Barcelona hosted Deportivo Alav\u00e9s in the La Liga. The match finished 1-2. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544429",
+    "date": "2026-01-31",
+    "competition": "La Liga",
+    "home_team": "Real Oviedo",
+    "away_team": "Girona FC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Real Oviedo hosted Girona FC in the La Liga. The match finished 1-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544424",
+    "date": "2026-01-31",
+    "competition": "La Liga",
+    "home_team": "CA Osasuna",
+    "away_team": "Villarreal CF",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "CA Osasuna hosted Villarreal CF in the La Liga. The match finished 2-2. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "high-scoring",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544426",
+    "date": "2026-01-31",
+    "competition": "La Liga",
+    "home_team": "Levante UD",
+    "away_team": "Club Atl\u00e9tico de Madrid",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Levante UD hosted Club Atl\u00e9tico de Madrid in the La Liga. The match finished 0-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544427",
+    "date": "2026-01-31",
+    "competition": "La Liga",
+    "home_team": "Elche CF",
+    "away_team": "FC Barcelona",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "Elche CF hosted FC Barcelona in the La Liga. The match finished 1-3. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544430",
+    "date": "2026-02-01",
+    "competition": "La Liga",
+    "home_team": "Real Madrid CF",
+    "away_team": "Rayo Vallecano de Madrid",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Real Madrid CF hosted Rayo Vallecano de Madrid in the La Liga. The match finished 2-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544422",
+    "date": "2026-02-01",
+    "competition": "La Liga",
+    "home_team": "Real Betis Balompi\u00e9",
+    "away_team": "Valencia CF",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Real Betis Balompi\u00e9 hosted Valencia CF in the La Liga. The match finished 2-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544428",
+    "date": "2026-02-01",
+    "competition": "La Liga",
+    "home_team": "Getafe CF",
+    "away_team": "RC Celta de Vigo",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Getafe CF hosted RC Celta de Vigo in the La Liga. The match finished 0-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544421",
+    "date": "2026-02-01",
+    "competition": "La Liga",
+    "home_team": "Athletic Club",
+    "away_team": "Real Sociedad de F\u00fatbol",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Athletic Club hosted Real Sociedad de F\u00fatbol in the La Liga. The match finished 1-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544423",
+    "date": "2026-02-02",
+    "competition": "La Liga",
+    "home_team": "RCD Mallorca",
+    "away_team": "Sevilla FC",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "RCD Mallorca hosted Sevilla FC in the La Liga. The match finished 4-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544435",
+    "date": "2026-02-06",
+    "competition": "La Liga",
+    "home_team": "RC Celta de Vigo",
+    "away_team": "CA Osasuna",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "RC Celta de Vigo hosted CA Osasuna in the La Liga. The match finished 1-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544434",
+    "date": "2026-02-07",
+    "competition": "La Liga",
+    "home_team": "FC Barcelona",
+    "away_team": "RCD Mallorca",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "FC Barcelona hosted RCD Mallorca in the La Liga. The match finished 3-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544436",
+    "date": "2026-02-07",
+    "competition": "La Liga",
+    "home_team": "Real Sociedad de F\u00fatbol",
+    "away_team": "Elche CF",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "Real Sociedad de F\u00fatbol hosted Elche CF in the La Liga. The match finished 3-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544431",
+    "date": "2026-02-08",
+    "competition": "La Liga",
+    "home_team": "Deportivo Alav\u00e9s",
+    "away_team": "Getafe CF",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Deportivo Alav\u00e9s hosted Getafe CF in the La Liga. The match finished 0-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544432",
+    "date": "2026-02-08",
+    "competition": "La Liga",
+    "home_team": "Athletic Club",
+    "away_team": "Levante UD",
+    "score": "4-2",
+    "venue": "Unknown",
+    "commentary": "Athletic Club hosted Levante UD in the La Liga. The match finished 4-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544438",
+    "date": "2026-02-08",
+    "competition": "La Liga",
+    "home_team": "Sevilla FC",
+    "away_team": "Girona FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Sevilla FC hosted Girona FC in the La Liga. The match finished 1-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544433",
+    "date": "2026-02-08",
+    "competition": "La Liga",
+    "home_team": "Club Atl\u00e9tico de Madrid",
+    "away_team": "Real Betis Balompi\u00e9",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Club Atl\u00e9tico de Madrid hosted Real Betis Balompi\u00e9 in the La Liga. The match finished 0-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544439",
+    "date": "2026-02-08",
+    "competition": "La Liga",
+    "home_team": "Valencia CF",
+    "away_team": "Real Madrid CF",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Valencia CF hosted Real Madrid CF in the La Liga. The match finished 0-2. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544437",
+    "date": "2026-02-09",
+    "competition": "La Liga",
+    "home_team": "Villarreal CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "Villarreal CF hosted RCD Espanyol de Barcelona in the La Liga. The match finished 4-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544441",
+    "date": "2026-02-13",
+    "competition": "La Liga",
+    "home_team": "Elche CF",
+    "away_team": "CA Osasuna",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Elche CF hosted CA Osasuna in the La Liga. The match finished 0-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw",
+      "goalless"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544450",
+    "date": "2026-02-14",
+    "competition": "La Liga",
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "RC Celta de Vigo",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "RCD Espanyol de Barcelona hosted RC Celta de Vigo in the La Liga. The match finished 2-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "high-scoring",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544442",
+    "date": "2026-02-14",
+    "competition": "La Liga",
+    "home_team": "Getafe CF",
+    "away_team": "Villarreal CF",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Getafe CF hosted Villarreal CF in the La Liga. The match finished 2-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544445",
+    "date": "2026-02-14",
+    "competition": "La Liga",
+    "home_team": "Sevilla FC",
+    "away_team": "Deportivo Alav\u00e9s",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Sevilla FC hosted Deportivo Alav\u00e9s in the La Liga. The match finished 1-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544444",
+    "date": "2026-02-14",
+    "competition": "La Liga",
+    "home_team": "Real Madrid CF",
+    "away_team": "Real Sociedad de F\u00fatbol",
+    "score": "4-1",
+    "venue": "Unknown",
+    "commentary": "Real Madrid CF hosted Real Sociedad de F\u00fatbol in the La Liga. The match finished 4-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544446",
+    "date": "2026-02-15",
+    "competition": "La Liga",
+    "home_team": "Real Oviedo",
+    "away_team": "Athletic Club",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "Real Oviedo hosted Athletic Club in the La Liga. The match finished 1-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544447",
+    "date": "2026-02-15",
+    "competition": "La Liga",
+    "home_team": "Rayo Vallecano de Madrid",
+    "away_team": "Club Atl\u00e9tico de Madrid",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Rayo Vallecano de Madrid hosted Club Atl\u00e9tico de Madrid in the La Liga. The match finished 3-0. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544443",
+    "date": "2026-02-15",
+    "competition": "La Liga",
+    "home_team": "Levante UD",
+    "away_team": "Valencia CF",
+    "score": "0-2",
+    "venue": "Unknown",
+    "commentary": "Levante UD hosted Valencia CF in the La Liga. The match finished 0-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544449",
+    "date": "2026-02-15",
+    "competition": "La Liga",
+    "home_team": "RCD Mallorca",
+    "away_team": "Real Betis Balompi\u00e9",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "RCD Mallorca hosted Real Betis Balompi\u00e9 in the La Liga. The match finished 1-2. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544448",
+    "date": "2026-02-16",
+    "competition": "La Liga",
+    "home_team": "Girona FC",
+    "away_team": "FC Barcelona",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Girona FC hosted FC Barcelona in the La Liga. The match finished 2-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544364",
+    "date": "2026-02-18",
+    "competition": "La Liga",
+    "home_team": "Levante UD",
+    "away_team": "Villarreal CF",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Levante UD hosted Villarreal CF in the La Liga. The match finished 0-1. Matchday 16 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544452",
+    "date": "2026-02-20",
+    "competition": "La Liga",
+    "home_team": "Athletic Club",
+    "away_team": "Elche CF",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Athletic Club hosted Elche CF in the La Liga. The match finished 2-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544460",
+    "date": "2026-02-21",
+    "competition": "La Liga",
+    "home_team": "Real Sociedad de F\u00fatbol",
+    "away_team": "Real Oviedo",
+    "score": "3-3",
+    "venue": "Unknown",
+    "commentary": "Real Sociedad de F\u00fatbol hosted Real Oviedo in the La Liga. The match finished 3-3. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544455",
+    "date": "2026-02-21",
+    "competition": "La Liga",
+    "home_team": "Real Betis Balompi\u00e9",
+    "away_team": "Rayo Vallecano de Madrid",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Real Betis Balompi\u00e9 hosted Rayo Vallecano de Madrid in the La Liga. The match finished 1-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544458",
+    "date": "2026-02-21",
+    "competition": "La Liga",
+    "home_team": "CA Osasuna",
+    "away_team": "Real Madrid CF",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "CA Osasuna hosted Real Madrid CF in the La Liga. The match finished 2-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544453",
+    "date": "2026-02-21",
+    "competition": "La Liga",
+    "home_team": "Club Atl\u00e9tico de Madrid",
+    "away_team": "RCD Espanyol de Barcelona",
+    "score": "4-2",
+    "venue": "Unknown",
+    "commentary": "Club Atl\u00e9tico de Madrid hosted RCD Espanyol de Barcelona in the La Liga. The match finished 4-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "high-scoring",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544457",
+    "date": "2026-02-22",
+    "competition": "La Liga",
+    "home_team": "Getafe CF",
+    "away_team": "Sevilla FC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Getafe CF hosted Sevilla FC in the La Liga. The match finished 0-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "away-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544454",
+    "date": "2026-02-22",
+    "competition": "La Liga",
+    "home_team": "FC Barcelona",
+    "away_team": "Levante UD",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "FC Barcelona hosted Levante UD in the La Liga. The match finished 3-0. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "big-win",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544456",
+    "date": "2026-02-22",
+    "competition": "La Liga",
+    "home_team": "RC Celta de Vigo",
+    "away_team": "RCD Mallorca",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "RC Celta de Vigo hosted RCD Mallorca in the La Liga. The match finished 2-0. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544459",
+    "date": "2026-02-22",
+    "competition": "La Liga",
+    "home_team": "Villarreal CF",
+    "away_team": "Valencia CF",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Villarreal CF hosted Valencia CF in the La Liga. The match finished 2-1. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544451",
+    "date": "2026-02-23",
+    "competition": "La Liga",
+    "home_team": "Deportivo Alav\u00e9s",
+    "away_team": "Girona FC",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Deportivo Alav\u00e9s hosted Girona FC in the La Liga. The match finished 2-2. Matchday 25 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "high-scoring",
+      "draw"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_544465",
+    "date": "2026-02-27",
+    "competition": "La Liga",
+    "home_team": "Levante UD",
+    "away_team": "Deportivo Alav\u00e9s",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Levante UD hosted Deportivo Alav\u00e9s in the La Liga. The match finished 2-0. Matchday 26 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "la-liga",
+      "home-win"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542584",
+    "date": "2026-01-30",
+    "competition": "Ligue 1",
+    "home_team": "Racing Club de Lens",
+    "away_team": "Le Havre AC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Racing Club de Lens hosted Le Havre AC in the Ligue 1. The match finished 1-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542579",
+    "date": "2026-01-31",
+    "competition": "Ligue 1",
+    "home_team": "Paris FC",
+    "away_team": "Olympique de Marseille",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Paris FC hosted Olympique de Marseille in the Ligue 1. The match finished 2-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542578",
+    "date": "2026-01-31",
+    "competition": "Ligue 1",
+    "home_team": "FC Lorient",
+    "away_team": "FC Nantes",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "FC Lorient hosted FC Nantes in the Ligue 1. The match finished 2-1. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542577",
+    "date": "2026-01-31",
+    "competition": "Ligue 1",
+    "home_team": "AS Monaco FC",
+    "away_team": "Stade Rennais FC 1901",
+    "score": "4-0",
+    "venue": "Unknown",
+    "commentary": "AS Monaco FC hosted Stade Rennais FC 1901 in the Ligue 1. The match finished 4-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542582",
+    "date": "2026-02-01",
+    "competition": "Ligue 1",
+    "home_team": "Olympique Lyonnais",
+    "away_team": "Lille OSC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Olympique Lyonnais hosted Lille OSC in the Ligue 1. The match finished 1-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542580",
+    "date": "2026-02-01",
+    "competition": "Ligue 1",
+    "home_team": "Toulouse FC",
+    "away_team": "AJ Auxerre",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "Toulouse FC hosted AJ Auxerre in the Ligue 1. The match finished 0-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542581",
+    "date": "2026-02-01",
+    "competition": "Ligue 1",
+    "home_team": "OGC Nice",
+    "away_team": "Stade Brestois 29",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "OGC Nice hosted Stade Brestois 29 in the Ligue 1. The match finished 2-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542585",
+    "date": "2026-02-01",
+    "competition": "Ligue 1",
+    "home_team": "Angers SCO",
+    "away_team": "FC Metz",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Angers SCO hosted FC Metz in the Ligue 1. The match finished 1-0. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542583",
+    "date": "2026-02-01",
+    "competition": "Ligue 1",
+    "home_team": "RC Strasbourg Alsace",
+    "away_team": "Paris Saint-Germain FC",
+    "score": "1-2",
+    "venue": "Unknown",
+    "commentary": "RC Strasbourg Alsace hosted Paris Saint-Germain FC in the Ligue 1. The match finished 1-2. Matchday 20 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542588",
+    "date": "2026-02-06",
+    "competition": "Ligue 1",
+    "home_team": "FC Metz",
+    "away_team": "Lille OSC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "FC Metz hosted Lille OSC in the Ligue 1. The match finished 0-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542592",
+    "date": "2026-02-07",
+    "competition": "Ligue 1",
+    "home_team": "Racing Club de Lens",
+    "away_team": "Stade Rennais FC 1901",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "Racing Club de Lens hosted Stade Rennais FC 1901 in the Ligue 1. The match finished 3-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542594",
+    "date": "2026-02-07",
+    "competition": "Ligue 1",
+    "home_team": "Stade Brestois 29",
+    "away_team": "FC Lorient",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Stade Brestois 29 hosted FC Lorient in the Ligue 1. The match finished 2-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542589",
+    "date": "2026-02-07",
+    "competition": "Ligue 1",
+    "home_team": "FC Nantes",
+    "away_team": "Olympique Lyonnais",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "FC Nantes hosted Olympique Lyonnais in the Ligue 1. The match finished 0-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542590",
+    "date": "2026-02-08",
+    "competition": "Ligue 1",
+    "home_team": "OGC Nice",
+    "away_team": "AS Monaco FC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "OGC Nice hosted AS Monaco FC in the Ligue 1. The match finished 0-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542586",
+    "date": "2026-02-08",
+    "competition": "Ligue 1",
+    "home_team": "Le Havre AC",
+    "away_team": "RC Strasbourg Alsace",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Le Havre AC hosted RC Strasbourg Alsace in the Ligue 1. The match finished 2-1. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542587",
+    "date": "2026-02-08",
+    "competition": "Ligue 1",
+    "home_team": "AJ Auxerre",
+    "away_team": "Paris FC",
+    "score": "0-0",
+    "venue": "Unknown",
+    "commentary": "AJ Auxerre hosted Paris FC in the Ligue 1. The match finished 0-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "goalless",
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542593",
+    "date": "2026-02-08",
+    "competition": "Ligue 1",
+    "home_team": "Angers SCO",
+    "away_team": "Toulouse FC",
+    "score": "1-0",
+    "venue": "Unknown",
+    "commentary": "Angers SCO hosted Toulouse FC in the Ligue 1. The match finished 1-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542591",
+    "date": "2026-02-08",
+    "competition": "Ligue 1",
+    "home_team": "Paris Saint-Germain FC",
+    "away_team": "Olympique de Marseille",
+    "score": "5-0",
+    "venue": "Unknown",
+    "commentary": "Paris Saint-Germain FC hosted Olympique de Marseille in the Ligue 1. The match finished 5-0. Matchday 21 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542603",
+    "date": "2026-02-13",
+    "competition": "Ligue 1",
+    "home_team": "Stade Rennais FC 1901",
+    "away_team": "Paris Saint-Germain FC",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "Stade Rennais FC 1901 hosted Paris Saint-Germain FC in the Ligue 1. The match finished 3-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542596",
+    "date": "2026-02-13",
+    "competition": "Ligue 1",
+    "home_team": "AS Monaco FC",
+    "away_team": "FC Nantes",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "AS Monaco FC hosted FC Nantes in the Ligue 1. The match finished 3-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542601",
+    "date": "2026-02-14",
+    "competition": "Ligue 1",
+    "home_team": "Olympique de Marseille",
+    "away_team": "RC Strasbourg Alsace",
+    "score": "2-2",
+    "venue": "Unknown",
+    "commentary": "Olympique de Marseille hosted RC Strasbourg Alsace in the Ligue 1. The match finished 2-2. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "high-scoring",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542602",
+    "date": "2026-02-14",
+    "competition": "Ligue 1",
+    "home_team": "Lille OSC",
+    "away_team": "Stade Brestois 29",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Lille OSC hosted Stade Brestois 29 in the Ligue 1. The match finished 1-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542599",
+    "date": "2026-02-14",
+    "competition": "Ligue 1",
+    "home_team": "Paris FC",
+    "away_team": "Racing Club de Lens",
+    "score": "0-5",
+    "venue": "Unknown",
+    "commentary": "Paris FC hosted Racing Club de Lens in the Ligue 1. The match finished 0-5. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542595",
+    "date": "2026-02-15",
+    "competition": "Ligue 1",
+    "home_team": "Le Havre AC",
+    "away_team": "Toulouse FC",
+    "score": "2-1",
+    "venue": "Unknown",
+    "commentary": "Le Havre AC hosted Toulouse FC in the Ligue 1. The match finished 2-1. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542597",
+    "date": "2026-02-15",
+    "competition": "Ligue 1",
+    "home_team": "FC Lorient",
+    "away_team": "Angers SCO",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "FC Lorient hosted Angers SCO in the Ligue 1. The match finished 2-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542598",
+    "date": "2026-02-15",
+    "competition": "Ligue 1",
+    "home_team": "FC Metz",
+    "away_team": "AJ Auxerre",
+    "score": "1-3",
+    "venue": "Unknown",
+    "commentary": "FC Metz hosted AJ Auxerre in the Ligue 1. The match finished 1-3. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542600",
+    "date": "2026-02-15",
+    "competition": "Ligue 1",
+    "home_team": "Olympique Lyonnais",
+    "away_team": "OGC Nice",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Olympique Lyonnais hosted OGC Nice in the Ligue 1. The match finished 2-0. Matchday 22 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542612",
+    "date": "2026-02-20",
+    "competition": "Ligue 1",
+    "home_team": "Stade Brestois 29",
+    "away_team": "Olympique de Marseille",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "Stade Brestois 29 hosted Olympique de Marseille in the Ligue 1. The match finished 2-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542610",
+    "date": "2026-02-21",
+    "competition": "Ligue 1",
+    "home_team": "Racing Club de Lens",
+    "away_team": "AS Monaco FC",
+    "score": "2-3",
+    "venue": "Unknown",
+    "commentary": "Racing Club de Lens hosted AS Monaco FC in the Ligue 1. The match finished 2-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "high-scoring",
+      "big-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542606",
+    "date": "2026-02-21",
+    "competition": "Ligue 1",
+    "home_team": "Toulouse FC",
+    "away_team": "Paris FC",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "Toulouse FC hosted Paris FC in the Ligue 1. The match finished 1-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542608",
+    "date": "2026-02-21",
+    "competition": "Ligue 1",
+    "home_team": "Paris Saint-Germain FC",
+    "away_team": "FC Metz",
+    "score": "3-0",
+    "venue": "Unknown",
+    "commentary": "Paris Saint-Germain FC hosted FC Metz in the Ligue 1. The match finished 3-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542604",
+    "date": "2026-02-22",
+    "competition": "Ligue 1",
+    "home_team": "AJ Auxerre",
+    "away_team": "Stade Rennais FC 1901",
+    "score": "0-3",
+    "venue": "Unknown",
+    "commentary": "AJ Auxerre hosted Stade Rennais FC 1901 in the Ligue 1. The match finished 0-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "big-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542605",
+    "date": "2026-02-22",
+    "competition": "Ligue 1",
+    "home_team": "FC Nantes",
+    "away_team": "Le Havre AC",
+    "score": "2-0",
+    "venue": "Unknown",
+    "commentary": "FC Nantes hosted Le Havre AC in the Ligue 1. The match finished 2-0. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542607",
+    "date": "2026-02-22",
+    "competition": "Ligue 1",
+    "home_team": "OGC Nice",
+    "away_team": "FC Lorient",
+    "score": "3-3",
+    "venue": "Unknown",
+    "commentary": "OGC Nice hosted FC Lorient in the Ligue 1. The match finished 3-3. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "big-win",
+      "high-scoring",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542611",
+    "date": "2026-02-22",
+    "competition": "Ligue 1",
+    "home_team": "Angers SCO",
+    "away_team": "Lille OSC",
+    "score": "0-1",
+    "venue": "Unknown",
+    "commentary": "Angers SCO hosted Lille OSC in the Ligue 1. The match finished 0-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "away-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542609",
+    "date": "2026-02-22",
+    "competition": "Ligue 1",
+    "home_team": "RC Strasbourg Alsace",
+    "away_team": "Olympique Lyonnais",
+    "score": "3-1",
+    "venue": "Unknown",
+    "commentary": "RC Strasbourg Alsace hosted Olympique Lyonnais in the Ligue 1. The match finished 3-1. Matchday 23 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "high-scoring",
+      "big-win",
+      "home-win",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  },
+  {
+    "match_id": "FD_542620",
+    "date": "2026-02-27",
+    "competition": "Ligue 1",
+    "home_team": "RC Strasbourg Alsace",
+    "away_team": "Racing Club de Lens",
+    "score": "1-1",
+    "venue": "Unknown",
+    "commentary": "RC Strasbourg Alsace hosted Racing Club de Lens in the Ligue 1. The match finished 1-1. Matchday 24 of the 2025 season.",
+    "stats": {
+      "possession": {
+        "home": null,
+        "away": null
+      },
+      "shots": {
+        "home": null,
+        "away": null
+      },
+      "key_passes": {
+        "home": null,
+        "away": null
+      },
+      "player_highlights": []
+    },
+    "tags": [
+      "draw",
+      "ligue-1"
+    ],
+    "source": "football-data.org"
+  }
+]

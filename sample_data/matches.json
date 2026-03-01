@@ -1,0 +1,186 @@
+[
+  {
+    "match_id": "M001",
+    "date": "2024-03-15",
+    "competition": "UEFA Champions League",
+    "home_team": "Barcelona",
+    "away_team": "Real Madrid",
+    "score": "3-2",
+    "venue": "Camp Nou",
+    "commentary": "An electrifying El Clasico at Camp Nou. Barcelona dominated possession in the first half with Pedri controlling the midfield. Lewandowski opened scoring with a clinical finish. Vinicius Jr equalized with a stunning counter-attack goal. Gavi had 4 key passes and won 8 duels. Pedri provided 5 key passes and orchestrated play from deep. Real Madrid's Bellingham scored a powerful header. Raphinha won it with a late free kick. Barcelona pressed high and created 18 chances.",
+    "stats": {
+      "possession": {"home": 62, "away": 38},
+      "shots": {"home": 18, "away": 12},
+      "key_passes": {"home": 14, "away": 8},
+      "player_highlights": [
+        {"name": "Pedri", "position": "midfielder", "key_passes": 5, "duels_won": 6},
+        {"name": "Gavi", "position": "midfielder", "key_passes": 4, "duels_won": 8},
+        {"name": "Lewandowski", "position": "forward", "goals": 1, "shots": 5},
+        {"name": "Vinicius Jr", "position": "forward", "goals": 1, "dribbles": 7},
+        {"name": "Bellingham", "position": "midfielder", "key_passes": 3, "goals": 1}
+      ]
+    },
+    "tags": ["el-clasico", "high-scoring", "comeback", "champions-league", "tactical-battle"]
+  },
+  {
+    "match_id": "M002",
+    "date": "2024-03-20",
+    "competition": "Premier League",
+    "home_team": "Manchester City",
+    "away_team": "Arsenal",
+    "score": "2-1",
+    "venue": "Etihad Stadium",
+    "commentary": "A tactical masterclass from Pep Guardiola. City pressed high from kick-off. De Bruyne returned from injury and immediately showed quality with 6 key passes. Rodri anchored the midfield and completed 98% of passes. Arsenal's Odegaard tried to break lines with incisive passes but was well-marshalled. Haaland scored a brace, both headers from De Bruyne crosses. Martinelli pulled one back for Arsenal. City's press forced 15 turnovers in Arsenal's half.",
+    "stats": {
+      "possession": {"home": 58, "away": 42},
+      "shots": {"home": 15, "away": 9},
+      "key_passes": {"home": 16, "away": 7},
+      "player_highlights": [
+        {"name": "De Bruyne", "position": "midfielder", "key_passes": 6, "assists": 2},
+        {"name": "Rodri", "position": "midfielder", "key_passes": 4, "pass_accuracy": 98},
+        {"name": "Haaland", "position": "forward", "goals": 2, "shots": 4},
+        {"name": "Odegaard", "position": "midfielder", "key_passes": 3, "duels_won": 4},
+        {"name": "Martinelli", "position": "forward", "goals": 1, "dribbles": 5}
+      ]
+    },
+    "tags": ["title-race", "tactical", "premier-league", "high-press", "clinical"]
+  },
+  {
+    "match_id": "M003",
+    "date": "2024-04-01",
+    "competition": "World Cup Qualifier",
+    "home_team": "Brazil",
+    "away_team": "Argentina",
+    "score": "1-1",
+    "venue": "Maracana",
+    "commentary": "A fiercely contested South American derby. Messi was instrumental throughout, completing 5 key passes and winning 3 free kicks. Rodrygo dazzled down the right flank with 8 dribbles. The match was physical with 6 yellow cards. Vinicius Jr was electric but wasteful in front of goal. Messi equalized with a typically composed finish after Rodrygo had given Brazil the lead. Both goalkeepers made crucial saves. A point each in the CONMEBOL qualifier.",
+    "stats": {
+      "possession": {"home": 52, "away": 48},
+      "shots": {"home": 10, "away": 11},
+      "key_passes": {"home": 9, "away": 11},
+      "player_highlights": [
+        {"name": "Messi", "position": "forward", "key_passes": 5, "goals": 1, "free_kicks_won": 3},
+        {"name": "Rodrygo", "position": "forward", "goals": 1, "dribbles": 8},
+        {"name": "Vinicius Jr", "position": "forward", "dribbles": 9, "shots": 4},
+        {"name": "Fabinho", "position": "midfielder", "key_passes": 2, "tackles": 6},
+        {"name": "De Paul", "position": "midfielder", "key_passes": 4, "duels_won": 9}
+      ]
+    },
+    "tags": ["world-cup-qualifier", "south-america", "rivalry", "physical", "draw"]
+  },
+  {
+    "match_id": "M004",
+    "date": "2024-04-10",
+    "competition": "Bundesliga",
+    "home_team": "Bayern Munich",
+    "away_team": "Borussia Dortmund",
+    "score": "4-0",
+    "venue": "Allianz Arena",
+    "commentary": "Der Klassiker turned into a Bayern demolition. Bayern's press was relentless from the first whistle. Joshua Kimmich was outstanding with 7 key passes from midfield, dictating tempo completely. Jamal Musiala glided past three players for the opener. Thomas Muller scored two with trademark positioning. Leon Goretzka added a thunderous volley. Dortmund couldn't hold the ball under Bayern's press. Kimmich controlled every phase of play.",
+    "stats": {
+      "possession": {"home": 65, "away": 35},
+      "shots": {"home": 22, "away": 5},
+      "key_passes": {"home": 19, "away": 4},
+      "player_highlights": [
+        {"name": "Kimmich", "position": "midfielder", "key_passes": 7, "pass_accuracy": 96},
+        {"name": "Musiala", "position": "midfielder", "key_passes": 5, "goals": 1, "dribbles": 6},
+        {"name": "Muller", "position": "forward", "goals": 2, "key_passes": 3},
+        {"name": "Goretzka", "position": "midfielder", "goals": 1, "key_passes": 4},
+        {"name": "Sancho", "position": "forward", "dribbles": 3, "shots": 2}
+      ]
+    },
+    "tags": ["der-klassiker", "dominant", "bundesliga", "press", "whitewash"]
+  },
+  {
+    "match_id": "M005",
+    "date": "2024-04-20",
+    "competition": "Serie A",
+    "home_team": "Inter Milan",
+    "away_team": "AC Milan",
+    "score": "2-0",
+    "venue": "San Siro",
+    "commentary": "The Milan derby was an intense tactical affair. Inter's defensive solidity was impeccable. Calhanoglu ran the show from deep with 5 key passes and brilliant positioning. Barella was tireless, covering every blade of grass. Lautaro Martinez showed predatory instinct scoring twice. AC Milan struggled to create chances against Inter's compact 3-5-2. Theo Hernandez's overlapping runs were neutralized by Inter's wingbacks. A dominant derby performance from the league leaders.",
+    "stats": {
+      "possession": {"home": 55, "away": 45},
+      "shots": {"home": 14, "away": 6},
+      "key_passes": {"home": 12, "away": 5},
+      "player_highlights": [
+        {"name": "Calhanoglu", "position": "midfielder", "key_passes": 5, "pass_accuracy": 94},
+        {"name": "Barella", "position": "midfielder", "key_passes": 4, "tackles": 5},
+        {"name": "Lautaro Martinez", "position": "forward", "goals": 2, "shots": 5},
+        {"name": "Theo Hernandez", "position": "defender", "key_passes": 2, "dribbles": 4},
+        {"name": "Leao", "position": "forward", "dribbles": 5, "shots": 3}
+      ]
+    },
+    "tags": ["milan-derby", "tactical", "serie-a", "defensive", "dominant"]
+  },
+  {
+    "match_id": "M006",
+    "date": "2024-05-01",
+    "competition": "La Liga",
+    "home_team": "Atletico Madrid",
+    "away_team": "Sevilla",
+    "score": "1-0",
+    "venue": "Wanda Metropolitano",
+    "commentary": "Atletico ground out a typical Simeone win. A low-block defensive performance was punctuated by a clinical counter-attack goal. Koke led the pressing from midfield with 3 key passes and 7 ball recoveries. Griezmann dropped into midfield to create overloads. The lone goal came from a rapid 3-pass counter finished by Morata. Sevilla had 65% possession but couldn't break Atletico's defensive block. Atletico's shape was disciplined and compact throughout.",
+    "stats": {
+      "possession": {"home": 35, "away": 65},
+      "shots": {"home": 7, "away": 14},
+      "key_passes": {"home": 6, "away": 10},
+      "player_highlights": [
+        {"name": "Koke", "position": "midfielder", "key_passes": 3, "ball_recoveries": 7},
+        {"name": "Griezmann", "position": "forward", "key_passes": 4, "dribbles": 3},
+        {"name": "Morata", "position": "forward", "goals": 1, "shots": 3},
+        {"name": "Saul", "position": "midfielder", "tackles": 6, "key_passes": 1},
+        {"name": "Ocampos", "position": "midfielder", "key_passes": 3, "dribbles": 4}
+      ]
+    },
+    "tags": ["la-liga", "defensive", "counter-attack", "low-block", "gritty"]
+  },
+  {
+    "match_id": "M007",
+    "date": "2024-05-15",
+    "competition": "Premier League",
+    "home_team": "Liverpool",
+    "away_team": "Chelsea",
+    "score": "3-1",
+    "venue": "Anfield",
+    "commentary": "Anfield roared as Liverpool put on an electrifying display. Trent Alexander-Arnold played as a midfielder and contributed 8 key passes, dominating the game creatively. Szoboszlai pressed relentlessly and added two goals. Salah was unstoppable on the right with 6 dribbles and 2 assists. Chelsea's Cole Palmer showed flashes of brilliance with 4 key passes but was outplayed. Liverpool's high energy counter-press won the ball back in dangerous areas repeatedly.",
+    "stats": {
+      "possession": {"home": 56, "away": 44},
+      "shots": {"home": 16, "away": 10},
+      "key_passes": {"home": 18, "away": 9},
+      "player_highlights": [
+        {"name": "Trent Alexander-Arnold", "position": "midfielder", "key_passes": 8, "assists": 1},
+        {"name": "Szoboszlai", "position": "midfielder", "goals": 2, "key_passes": 5},
+        {"name": "Salah", "position": "forward", "assists": 2, "dribbles": 6},
+        {"name": "Cole Palmer", "position": "midfielder", "key_passes": 4, "shots": 3},
+        {"name": "Nunez", "position": "forward", "goals": 1, "shots": 5}
+      ]
+    },
+    "tags": ["premier-league", "anfield", "high-energy", "attacking", "creative-midfield"]
+  },
+  {
+    "match_id": "M008",
+    "date": "2024-05-22",
+    "competition": "World Cup Qualifier",
+    "home_team": "France",
+    "away_team": "Germany",
+    "score": "2-2",
+    "venue": "Stade de France",
+    "commentary": "A classic European heavyweight encounter. Mbappe was unstoppable in the first half with pace and directness, scoring one and assisting one. Toni Kroos orchestrated Germany with elegance and precision from midfield, delivering 6 key passes. Gundogan showed composure under pressure with 5 key passes. France's Tchouameni anchored defensively while Rabiot surged forward. Both teams showed attacking quality. Muller scored a late equalizer with his trademark positioning run.",
+    "stats": {
+      "possession": {"home": 50, "away": 50},
+      "shots": {"home": 13, "away": 12},
+      "key_passes": {"home": 11, "away": 13},
+      "player_highlights": [
+        {"name": "Kroos", "position": "midfielder", "key_passes": 6, "pass_accuracy": 97},
+        {"name": "Gundogan", "position": "midfielder", "key_passes": 5, "goals": 1},
+        {"name": "Mbappe", "position": "forward", "goals": 1, "assists": 1, "dribbles": 7},
+        {"name": "Tchouameni", "position": "midfielder", "key_passes": 3, "tackles": 5},
+        {"name": "Muller", "position": "forward", "goals": 1, "key_passes": 2}
+      ]
+    },
+    "tags": ["world-cup-qualifier", "europe", "heavyweight", "draw", "classic"]
+  }
+]
